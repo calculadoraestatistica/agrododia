@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27T18:54:32-03:00",
+  "updated_at": "2026-11-30T19:00:24-03:00",
   "source": "CEPEA/Esalq",
   "source_url": "https://www.cepea.org.br/",
   "items": [
@@ -8,108 +8,108 @@
       "slug": "boi-gordo",
       "icon": "boi",
       "unit": "@",
-      "value": 398.2,
-      "value_display": "R$ 398,20",
-      "date": "2026-11-27"
+      "value": 398.1,
+      "value_display": "R$ 398,10",
+      "date": "2026-11-30"
     },
     {
       "name": "Bezerro - MS",
       "slug": "bezerro-ms",
       "icon": "",
       "unit": "cabeça",
-      "value": 3674.62,
-      "value_display": "R$ 3.674,62",
-      "date": "2026-11-27"
+      "value": 3678.51,
+      "value_display": "R$ 3.678,51",
+      "date": "2026-11-30"
     },
     {
       "name": "Bezerro - SP",
       "slug": "bezerro-sp",
       "icon": "",
       "unit": "cabeça",
-      "value": 3500.17,
-      "value_display": "R$ 3.500,17",
-      "date": "2026-11-27"
+      "value": 3497.43,
+      "value_display": "R$ 3.497,43",
+      "date": "2026-11-30"
     },
     {
       "name": "Soja - PR",
       "slug": "soja-pr",
       "icon": "soja",
       "unit": "sc de 60kg",
-      "value": 160.74,
-      "value_display": "R$ 160,74",
-      "date": "2026-11-27"
+      "value": 158.83,
+      "value_display": "R$ 158,83",
+      "date": "2026-11-30"
     },
     {
       "name": "Milho",
       "slug": "milho",
       "icon": "milho",
       "unit": "sc de 60kg",
-      "value": 67.98,
-      "value_display": "R$ 67,98",
-      "date": "2026-11-27"
+      "value": 67.97,
+      "value_display": "R$ 67,97",
+      "date": "2026-11-30"
     },
     {
       "name": "Trigo - PR",
       "slug": "trigo-pr",
       "icon": "",
       "unit": "t",
-      "value": 1581.88,
-      "value_display": "R$ 1.581,88",
-      "date": "2026-11-27"
+      "value": 1581.91,
+      "value_display": "R$ 1.581,91",
+      "date": "2026-11-30"
     },
     {
       "name": "Trigo - RS",
       "slug": "trigo-rs",
       "icon": "",
       "unit": "t",
-      "value": 1465.91,
-      "value_display": "R$ 1.465,91",
-      "date": "2026-11-27"
+      "value": 1471.7,
+      "value_display": "R$ 1.471,70",
+      "date": "2026-11-30"
     },
     {
       "name": "Café Arábica",
       "slug": "cafe-arabica",
       "icon": "cafe",
       "unit": "sc de 60kg",
-      "value": 1668.99,
-      "value_display": "R$ 1.668,99",
-      "date": "2026-11-27"
+      "value": 1655.43,
+      "value_display": "R$ 1.655,43",
+      "date": "2026-11-30"
     },
     {
       "name": "Café Robusta",
       "slug": "caf-robusta",
       "icon": "",
       "unit": "sc de 60kg",
-      "value": 874.69,
-      "value_display": "R$ 874,69",
-      "date": "2026-11-27"
+      "value": 875.94,
+      "value_display": "R$ 875,94",
+      "date": "2026-11-30"
     },
     {
       "name": "ARROZ EM CASCA CEPEA/IRGA-RS (58% DE GRÃOS INTEIROS)",
       "slug": "arroz-em-casca-cepea-irga-rs-58-de-gr-os-inteiros",
       "icon": "",
       "unit": "sc de 50kg",
-      "value": 81.64,
-      "value_display": "R$ 81,64",
-      "date": "2026-11-27"
+      "value": 81.81,
+      "value_display": "R$ 81,81",
+      "date": "2026-11-30"
     },
     {
       "name": "Açúcar - SP",
       "slug": "a-car-sp",
       "icon": "",
       "unit": "sc de 50kg",
-      "value": 131.17,
-      "value_display": "R$ 131,17",
-      "date": "2026-11-27"
+      "value": 132.37,
+      "value_display": "R$ 132,37",
+      "date": "2026-11-30"
     },
     {
       "name": "Açúcar - Santos",
       "slug": "a-car-santos",
       "icon": "",
       "unit": "sc de 50kg",
-      "value": 138.11,
-      "value_display": "R$ 138,11",
-      "date": "2026-11-27"
+      "value": 137.59,
+      "value_display": "R$ 137,59",
+      "date": "2026-11-30"
     },
     {
       "name": "Etanol Anidro - AL",

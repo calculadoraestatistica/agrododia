@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T19:00:24-03:00",
+  "updated_at": "2026-12-01T19:00:27-03:00",
   "source": "CEPEA/Esalq",
   "source_url": "https://www.cepea.org.br/",
   "items": [
@@ -71,27 +71,27 @@
       "slug": "cafe-arabica",
       "icon": "cafe",
       "unit": "sc de 60kg",
-      "value": 1655.43,
-      "value_display": "R$ 1.655,43",
-      "date": "2026-11-30"
+      "value": 1636.34,
+      "value_display": "R$ 1.636,34",
+      "date": "2026-12-01"
     },
     {
       "name": "Café Robusta",
       "slug": "caf-robusta",
       "icon": "",
       "unit": "sc de 60kg",
-      "value": 875.94,
-      "value_display": "R$ 875,94",
-      "date": "2026-11-30"
+      "value": 874.27,
+      "value_display": "R$ 874,27",
+      "date": "2026-12-01"
     },
     {
       "name": "ARROZ EM CASCA CEPEA/IRGA-RS (58% DE GRÃOS INTEIROS)",
       "slug": "arroz-em-casca-cepea-irga-rs-58-de-gr-os-inteiros",
       "icon": "",
       "unit": "sc de 50kg",
-      "value": 81.81,
-      "value_display": "R$ 81,81",
-      "date": "2026-11-30"
+      "value": 81.61,
+      "value_display": "R$ 81,61",
+      "date": "2026-12-01"
     },
     {
       "name": "Açúcar - SP",

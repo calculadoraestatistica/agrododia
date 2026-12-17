@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:00:23-03:00",
+  "updated_at": "2026-12-17T19:00:25-03:00",
   "source": "CEPEA/Esalq",
   "source_url": "https://www.cepea.org.br/",
   "items": [
@@ -8,36 +8,36 @@
       "slug": "boi-gordo",
       "icon": "boi",
       "unit": "@",
-      "value": 394.3,
-      "value_display": "R$ 394,30",
-      "date": "2026-12-16"
+      "value": 394.2,
+      "value_display": "R$ 394,20",
+      "date": "2026-12-17"
     },
     {
       "name": "Soja - PR",
       "slug": "soja-pr",
       "icon": "soja",
       "unit": "sc de 60kg",
-      "value": 158.23,
-      "value_display": "R$ 158,23",
-      "date": "2026-12-16"
+      "value": 157.35,
+      "value_display": "R$ 157,35",
+      "date": "2026-12-17"
     },
     {
       "name": "Milho",
       "slug": "milho",
       "icon": "milho",
       "unit": "sc de 60kg",
-      "value": 65.92,
-      "value_display": "R$ 65,92",
-      "date": "2026-12-16"
+      "value": 65.93,
+      "value_display": "R$ 65,93",
+      "date": "2026-12-17"
     },
     {
       "name": "Café Arábica",
       "slug": "cafe-arabica",
       "icon": "cafe",
       "unit": "sc de 60kg",
-      "value": 1652.74,
-      "value_display": "R$ 1.652,74",
-      "date": "2026-12-16"
+      "value": 1667.87,
+      "value_display": "R$ 1.667,87",
+      "date": "2026-12-17"
     }
   ]
 }

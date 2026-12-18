@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:00:25-03:00",
+  "updated_at": "2026-12-18T19:00:26-03:00",
   "source": "CEPEA/Esalq",
   "source_url": "https://www.cepea.org.br/",
   "items": [
@@ -8,117 +8,117 @@
       "slug": "boi-gordo",
       "icon": "boi",
       "unit": "@",
-      "value": 394.2,
-      "value_display": "R$ 394,20",
-      "date": "2026-12-17"
+      "value": 393.55,
+      "value_display": "R$ 393,55",
+      "date": "2026-12-18"
     },
     {
       "name": "Bezerro - MS",
       "slug": "bezerro-ms",
       "icon": "",
       "unit": "cabeça",
-      "value": 3694.64,
-      "value_display": "R$ 3.694,64",
-      "date": "2026-12-17"
+      "value": 3689.29,
+      "value_display": "R$ 3.689,29",
+      "date": "2026-12-18"
     },
     {
       "name": "Bezerro - SP",
       "slug": "bezerro-sp",
       "icon": "",
       "unit": "cabeça",
-      "value": 3549.56,
-      "value_display": "R$ 3.549,56",
-      "date": "2026-12-17"
+      "value": 3549.47,
+      "value_display": "R$ 3.549,47",
+      "date": "2026-12-18"
     },
     {
       "name": "Soja - PR",
       "slug": "soja-pr",
       "icon": "soja",
       "unit": "sc de 60kg",
-      "value": 157.35,
-      "value_display": "R$ 157,35",
-      "date": "2026-12-17"
+      "value": 157.13,
+      "value_display": "R$ 157,13",
+      "date": "2026-12-18"
     },
     {
       "name": "Milho",
       "slug": "milho",
       "icon": "milho",
       "unit": "sc de 60kg",
-      "value": 65.93,
-      "value_display": "R$ 65,93",
-      "date": "2026-12-17"
+      "value": 65.73,
+      "value_display": "R$ 65,73",
+      "date": "2026-12-18"
     },
     {
       "name": "Trigo - PR",
       "slug": "trigo-pr",
       "icon": "",
       "unit": "t",
-      "value": 1584.11,
-      "value_display": "R$ 1.584,11",
-      "date": "2026-12-17"
+      "value": 1599.31,
+      "value_display": "R$ 1.599,31",
+      "date": "2026-12-18"
     },
     {
       "name": "Trigo - RS",
       "slug": "trigo-rs",
       "icon": "",
       "unit": "t",
-      "value": 1440.25,
-      "value_display": "R$ 1.440,25",
-      "date": "2026-12-17"
+      "value": 1432.09,
+      "value_display": "R$ 1.432,09",
+      "date": "2026-12-18"
     },
     {
       "name": "Café Arábica",
       "slug": "cafe-arabica",
       "icon": "cafe",
       "unit": "sc de 60kg",
-      "value": 1667.87,
-      "value_display": "R$ 1.667,87",
-      "date": "2026-12-17"
+      "value": 1690.16,
+      "value_display": "R$ 1.690,16",
+      "date": "2026-12-18"
     },
     {
       "name": "Café Robusta",
       "slug": "caf-robusta",
       "icon": "",
       "unit": "sc de 60kg",
-      "value": 812.38,
-      "value_display": "R$ 812,38",
-      "date": "2026-12-17"
+      "value": 824.26,
+      "value_display": "R$ 824,26",
+      "date": "2026-12-18"
     },
     {
       "name": "ARROZ EM CASCA CEPEA/IRGA-RS (58% DE GRÃOS INTEIROS)",
       "slug": "arroz-em-casca-cepea-irga-rs-58-de-gr-os-inteiros",
       "icon": "",
       "unit": "sc de 50kg",
-      "value": 80.62,
-      "value_display": "R$ 80,62",
-      "date": "2026-12-17"
+      "value": 80.63,
+      "value_display": "R$ 80,63",
+      "date": "2026-12-18"
     },
     {
       "name": "Açúcar - SP",
       "slug": "a-car-sp",
       "icon": "",
       "unit": "sc de 50kg",
-      "value": 137.7,
-      "value_display": "R$ 137,70",
-      "date": "2026-12-17"
+      "value": 139.78,
+      "value_display": "R$ 139,78",
+      "date": "2026-12-18"
     },
     {
       "name": "Açúcar - Santos",
       "slug": "a-car-santos",
       "icon": "",
       "unit": "sc de 50kg",
-      "value": 137.86,
-      "value_display": "R$ 137,86",
-      "date": "2026-12-17"
+      "value": 135.76,
+      "value_display": "R$ 135,76",
+      "date": "2026-12-18"
     },
     {
       "name": "Etanol Anidro - AL",
       "slug": "etanol-anidro-al",
       "icon": "",
       "unit": "litro",
-      "value": 3.6345,
-      "value_display": "R$ 3,6345",
-      "date": "2026-12-11"
+      "value": 3.6078,
+      "value_display": "R$ 3,6078",
+      "date": "2026-12-18"
     },
     {
       "name": "Etanol Anidro - MT",
@@ -134,72 +134,72 @@
       "slug": "etanol-anidro-pb",
       "icon": "",
       "unit": "litro",
-      "value": 3.5095,
-      "value_display": "R$ 3,5095",
-      "date": "2026-12-11"
+      "value": 3.6187,
+      "value_display": "R$ 3,6187",
+      "date": "2026-12-18"
     },
     {
       "name": "Etanol Anidro - PE",
       "slug": "etanol-anidro-pe",
       "icon": "",
       "unit": "litro",
-      "value": 3.5245,
-      "value_display": "R$ 3,5245",
-      "date": "2026-12-11"
+      "value": 3.6166,
+      "value_display": "R$ 3,6166",
+      "date": "2026-12-18"
     },
     {
       "name": "Etanol Anidro - SP",
       "slug": "etanol-anidro-sp",
       "icon": "",
       "unit": "litro",
-      "value": 3.5068,
-      "value_display": "R$ 3,5068",
-      "date": "2026-12-11"
+      "value": 3.5904,
+      "value_display": "R$ 3,5904",
+      "date": "2026-12-18"
     },
     {
       "name": "Etanol Hidratado - AL",
       "slug": "etanol-hidratado-al",
       "icon": "",
       "unit": "litro",
-      "value": 3.3098,
-      "value_display": "R$ 3,3098",
-      "date": "2026-12-11"
+      "value": 3.3485,
+      "value_display": "R$ 3,3485",
+      "date": "2026-12-18"
     },
     {
       "name": "Etanol Hidratado - GO",
       "slug": "etanol-hidratado-go",
       "icon": "",
       "unit": "litro",
-      "value": 3.461,
-      "value_display": "R$ 3,461",
-      "date": "2026-12-11"
+      "value": 3.4949,
+      "value_display": "R$ 3,4949",
+      "date": "2026-12-18"
     },
     {
       "name": "Etanol Hidratado - MT",
       "slug": "etanol-hidratado-mt",
       "icon": "",
       "unit": "m3",
-      "value": 3359.77,
-      "value_display": "R$ 3.359,77",
-      "date": "2026-12-11"
+      "value": 3383.44,
+      "value_display": "R$ 3.383,44",
+      "date": "2026-12-18"
     },
     {
       "name": "Etanol Hidratado - PE",
       "slug": "etanol-hidratado-pe",
       "icon": "",
       "unit": "litro",
-      "value": 3.3734,
-      "value_display": "R$ 3,3734",
-      "date": "2026-12-11"
+      "value": 3.3887,
+      "value_display": "R$ 3,3887",
+      "date": "2026-12-18"
     },
     {
       "name": "Etanol Hidratado - SP",
       "slug": "etanol-hidratado-sp",
       "icon": "",
       "unit": "litro",
-      "value": 2.9873,
-      "value_display": "R$ 2,9873",
-      "date": "2026-12-11"
+      "value": 3.0622,
+      "value_display": "R$ 3,0622",
+      "date": "2026-12-18"
     }
   ]
 }
